@@ -104,7 +104,7 @@ const userData = {
       }
     ],
     resumeUrl:
-      "https://drive.google.com/file/d/1klZCnDQfJaA25DlmDPP_ohpHdHsxLwIS/view?usp=sharing",
+      "https://drive.google.com/file/d/1nYhEm1B4Md39-FAqDzUOGefFpvzq7Y6s/view?usp=sharing",
     socialLinks: {
       instagram: "https://www.instagram.com/aayush.vj?igsh=MWM4dW9reHlqeWJkYw==",
       linkedin: "https://www.linkedin.com/in/aayush-vijayvergiya-439709b5",
